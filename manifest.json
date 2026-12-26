@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Smart Tab Organizer",
+  "version": "1.0.0",
+  "description": "Intelligently analyze and group your open browser tabs with an interactive preview before applying changes.",
+  "permissions": [
+    "tabs",
+    "tabGroups",
+    "storage"
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "Smart Tab Organizer",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  }
+} 

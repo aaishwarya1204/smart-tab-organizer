@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Tab Organizer</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="header__title-row">
+        <h1>Smart Tab Organizer</h1>
+        <span id="status-badge" class="badge">Loading…</span>
+      </div>
+      <p class="header__subtitle">Review suggested tab groups before applying changes.</p>
+    </header>
+    <div class="toolbar">
+      <button id="new-group-btn" class="btn btn--small" type="button">
+        + New Group
+      </button>
+      <button id="clear-memory-btn" class="btn-link" type="button" title="Reset remembered group preferences">
+        Reset Memory
+      </button>
+    </div>
+
+    <main id="content" class="content">
+      <section class="empty-state">
+        <p class="empty-state__title">Extension installed and ready</p>
+        <p class="empty-state__hint">
+          Next step: connect the Chrome Tabs API to inspect your currently open tabs.
+        </p>
+      </section>
+    </main>
+
+    <div class="prefs-bar">
+      <label class="prefs-toggle">
+        <input id="collapse-toggle" type="checkbox" />
+        <span>Collapse groups after applying</span>
+      </label>
+    </div>
+
+    <footer class="footer">
+      <button id="ungroup-btn" class="btn btn--secondary" type="button">
+        Ungroup All
+      </button>
+      <button id="apply-btn" class="btn btn--primary" type="button" disabled>
+        Apply Groups
+      </button>
+    </footer>
+  </div>
+
+  <script src="grouper.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
